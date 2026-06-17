@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NexCore — Build The Future With Smart Technology</title>
+  <meta name="description" content="Empowering businesses with AI-driven solutions to scale faster and work smarter. Join 50,000+ users worldwide.">
+  <meta name="keywords" content="AI, SaaS, analytics, automation, cloud, startup, enterprise, dashboard">
+  <meta name="author" content="NexCore Technologies">
+  <meta name="theme-color" content="#0F172A">
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="NexCore — Build The Future With Smart Technology">
+  <meta property="og:description" content="Empowering businesses with AI-driven solutions to scale faster and work smarter.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nexcore.tech">
+  <meta property="og:image" content="https://nexcore.tech/og-image.jpg">
+  
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NexCore — Build The Future With Smart Technology">
+  <meta name="twitter:description" content="Empowering businesses with AI-driven solutions to scale faster and work smarter.">
+  
+  <!-- Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "NexCore",
+    "url": "https://nexcore.tech",
+    "logo": "https://nexcore.tech/logo.png",
+    "description": "AI-driven solutions to scale faster and work smarter.",
+    "sameAs": [
+      "https://twitter.com/nexcore",
+      "https://linkedin.com/company/nexcore",
+      "https://github.com/nexcore"
+    ],
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "email": "hello@nexcore.tech",
+      "contactType": "sales"
+    }
+  }
+  </script>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#6366F1',
+            secondary: '#8B5CF6',
+            accent: '#06B6D4',
+            dark: '#0F172A',
+            light: '#F8FAFC',
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-dark text-light overflow-x-hidden antialiased">
+
+  <!-- Navigation -->
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-400 border-b border-transparent">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Logo -->
+        <a href="#home" class="flex items-center gap-2 group">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold text-lg shadow-lg shadow-primary/30 group-hover:shadow-primary/50 transition-all">
+            N
+          </div>
+          <span class="text-xl font-bold tracking-tight">NexCore</span>
+        </a>
+        
+        <!-- Desktop Menu -->
+        <div class="hidden md:flex items-center gap-8">
+          <a href="#home" class="text-sm font-medium text-light/70 hover:text-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-0 after:bg-primary after:transition-all hover:after:w-full">Home</a>
+          <a href="#features" class="text-sm font-medium text-light/70 hover:text-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-0 after:bg-primary after:transition-all hover:after:w-full">Features</a>
+          <a href="#pricing" class="text-sm font-medium text-light/70 hover:text-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-0 after:bg-primary after:transition-all hover:after:w-full">Pricing</a>
+          <a href="#testimonials" class="text-sm font-medium text-light/70 hover:text-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-0 after:bg-primary after:transition-all hover:after:w-full">Testimonials</a>
+          <a href="#contact" class="text-sm font-medium text-light/70 hover:text-light transition-colors relative after:absolute after:bottom-[-4px] after:left-0 after:h-[2px] after:w-0 after:bg-primary after:transition-all hover:after:w-full">Contact</a>
+        </div>
+        
+        <!-- CTA -->
+        <div class="hidden md:block">
+          <a href="#pricing" class="btn-primary px-5 py-2.5 rounded-full text-sm font-semibold inline-flex items-center gap-2 hover:gap-3 transition-all">
+            Get Started
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+        
+        <!-- Mobile Menu Button -->
+        <button id="menu-btn" class="md:hidden p-2 text-light/80 hover:text-light" aria-label="Toggle menu">
+          <i data-lucide="menu" class="w-6 h-6" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+    
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden glass-strong border-t border-white/10">
+      <div class="px-4 pt-4 pb-6 space-y-2">
+        <a href="#home" class="block px-3 py-2 rounded-lg text-base font-medium text-light/80 hover:bg-white/5 hover:text-light">Home</a>
+        <a href="#features" class="block px-3 py-2 rounded-lg text-base font-medium text-light/80 hover:bg-white/5 hover:text-light">Features</a>
+        <a href="#pricing" class="block px-3 py-2 rounded-lg text-base font-medium text-light/80 hover:bg-white/5 hover:text-light">Pricing</a>
+        <a href="#testimonials" class="block px-3 py-2 rounded-lg text-base font-medium text-light/80 hover:bg-white/5 hover:text-light">Testimonials</a>
+        <a href="#contact" class="block px-3 py-2 rounded-lg text-base font-medium text-light/80 hover:bg-white/5 hover:text-light">Contact</a>
+        <div class="pt-2">
+          <a href="#pricing" class="block w-full text-center btn-primary px-5 py-3 rounded-xl text-sm font-semibold">Get Started</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center pt-20 overflow-hidden bg-mesh">
+      <!-- Background Glows -->
+      <div class="absolute top-[-10%] left-[-10%] w-[500px] h-[500px] bg-primary/20 rounded-full blur-[120px] pointer-events-none animate-pulse"></div>
+      <div class="absolute bottom-[-10%] right-[-10%] w-[600px] h-[600px] bg-secondary/20 rounded-full blur-[120px] pointer-events-none animate-pulse" style="animation-delay: 1s"></div>
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-accent/10 rounded-full blur-[100px] pointer-events-none"></div>
+      
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10 w-full">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <!-- Left Content -->
+          <div class="text-center lg:text-left">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass text-xs font-medium text-primary mb-6 border border-primary/20">
+              <span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+              New: AI Automation v2.0 is live
+            </div>
+            
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl xl:text-7xl font-bold leading-tight mb-6">
+              <span class="hero-headline block">Build The Future</span>
+              <span class="hero-headline block text-gradient">With Smart</span>
+              <span class="hero-headline block text-gradient">Technology</span>
+            </h1>
+            
+            <p class="hero-sub text-lg sm:text-xl text-light/60 max-w-xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+              Empowering businesses with AI-driven solutions to scale faster and work smarter. Experience the next generation of enterprise technology.
+            </p>
+            
+            <div class="hero-cta flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+              <a href="#pricing" class="btn-primary px-8 py-4 rounded-full text-base font-semibold inline-flex items-center gap-2 shadow-lg shadow-primary/40 hover:shadow-primary/60 transition-all w-full sm:w-auto justify-center">
+                Start Free Trial
+                <i data-lucide="arrow-right" class="w-5 h-5"></i>
+              </a>
+              <button id="watch-demo" class="px-8 py-4 rounded-full text-base font-semibold inline-flex items-center gap-2 border border-white/10 hover:bg-white/5 hover:border-white/20 transition-all w-full sm:w-auto justify-center group">
+                <span class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center group-hover:bg-white/20 transition-colors">
+                  <i data-lucide="play" class="w-4 h-4 ml-0.5"></i>
+                </span>
+                Watch Demo
+              </button>
+            </div>
+            
+            <div class="mt-10 flex items-center justify-center lg:justify-start gap-4 text-sm text-light/50">
+              <div class="flex -space-x-2">
+                <img src="http://static.photos/people/200x200/10" alt="User" class="w-8 h-8 rounded-full border-2 border-dark" loading="lazy">
+                <img src="http://static.photos/people/200x200/20" alt="User" class="w-8 h-8 rounded-full border-2 border-dark" loading="lazy">
+                <img src="http://static.photos/people/200x200/30" alt="User" class="w-8 h-8 rounded-full border-2 border-dark" loading="lazy">
+                <div class="w-8 h-8 rounded-full border-2 border-dark bg-primary/30 flex items-center justify-center text-xs font-bold">+2k</div>
+              </div>
+              <p>Trusted by <span class="text-light font-semibold">2,000+</span> teams</p>
+            </div>
+          </div>
+          
+          <!-- Right Content / Dashboard -->
+          <div class="relative hero-dashboard-wrapper">
+            <div class="hero-dashboard relative mx-auto max-w-2xl">
+              <div class="glass rounded-2xl p-2 sm:p-4 shadow-2xl shadow-primary/20 border border-white/10 animate-float">
+                <!-- Browser Header -->
+                <div class="flex items-center gap-2 px-3 py-2 sm:px-4 sm:py-3 border-b border-white/10 mb-2 sm:mb-4">
+                  <div class="flex gap-1.5">
+                    <div class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-red-500/80"></div>
+                    <div class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-yellow-500/80"></div>
+                    <div class="w-2.5 h-2.5 sm:w-3 sm:h-3 rounded-full bg-green-500/80"></div>
+                  </div>
+                  <div class="flex-1 mx-4">
+                    <div class="bg-white/5 rounded-md h-6 sm:h-8 w-full max-w-md mx-auto flex items-center px-3 text-[10px] sm:text-xs text-white/30 font-mono">
+                      app.nexcore.tech/dashboard
+                    </div>
+                  </div>
+                </div>
+                
+                <!-- Dashboard Body -->
+                <div class="grid grid-cols-12 gap-2 sm:gap-4 p-2 sm:p-4">
+                  <!-- Sidebar -->
+                  <div class="col-span-3 glass rounded-xl p-2 sm:p-3 flex flex-col gap-2 sm:gap-3 hidden md:flex">
+                    <div class="h-5 sm:h-6 w-16 sm:w-24 bg-white/10 rounded mb-1"></div>
+                    <div class="h-2 sm:h-3 w-full bg-white/5 rounded"></div>
+                    <div class="h-2 sm:h-3 w-3/4 bg-white/5 rounded"></div>
+                    <div class="h-2 sm:h-3 w-5/6 bg-white/5 rounded"></div>
+                    <div class="h-2 sm:h-3 w-full bg-white/5 rounded"></div>
+                    <div class="mt-auto pt-2 sm:pt-4 border-t border-white/10">
+                      <div class="flex items-center gap-2">
+                        <div class="h-6 w-6 sm:h-8 sm:w-8 bg-primary/30 rounded-full"></div>
+                        <div class="h-2 w-12 bg-white/10 rounded"></div>
+                      </div>
+                    </div>
+                  </div>
+                  
+                  <!-- Main Area -->
+                  <div class="col-span-12 md:col-span-9 flex flex-col gap-2 sm:gap-4">
+                    <!-- Stats Row -->
+                    <div class="grid grid-cols-3 gap-2 sm:gap-4">
+                      <div class="glass rounded-xl p-2 sm:p-4">
+                        <div class="text-[10px] sm:text-xs text-white/50 mb-1">Revenue</div>
+                        <div class="text-sm sm:text-xl font-bold text-white">$48.2k</div>
+                        <div class="h-1 w-full bg-white/10 mt-1 sm:mt-2 rounded-full overflow-hidden">
+                          <div class="h-full bg-primary w-3/4 rounded-full"></div>
+                        </div>
+                      </div>
+                      <div class="glass rounded-xl p-2 sm:p-4">
+                        <div class="text-[10px] sm:text-xs text-white/50 mb-1">Users</div>
+                        <div class="text-sm sm:text-xl font-bold text-white">12,403</div>
+                        <div class="h-1 w-full bg-white/10 mt-1 sm:mt-2 rounded-full overflow-hidden">
+                          <div class="h-full bg-secondary w-1/2 rounded-full"></div>
+                        </div>
+                      </div>
+                      <div class="glass rounded-xl p-2 sm:p-4">
+                        <div class="text-[10px] sm:text-xs text-white/50 mb-1">Growth</div>
+                        <div class="text-sm sm:text-xl font-bold text-white">+24%</div>
+                        <div class="h-1 w-full bg-white/10 mt-1 sm:mt-2 rounded-full overflow-hidden">
+                          <div class="h-full bg-accent w-2/3 rounded-full"></div>
+                        </div>
+                      </div>
+                    </div>
+                    
+                    <!-- Chart -->
+                    <div class="glass rounded-xl p-2 sm:p-4 flex-1 min-h-[100px] sm:min-h-[140px] relative overflow-hidden">
+                      <div class="text-[10px] sm:text-xs text-white/50 mb-2 sm:mb-4">Analytics Overview</div>
+                      <div class="flex items-end justify-between h-16 sm:h-24 gap-1 sm:gap-2">
+                        <div class="w-full bg-gradient-to-t from-primary/60 to-primary/20 rounded-t-sm h-[40%]"></div>
+                        <div class="w-full bg-gradient-to-t from-primary/60 to-primary/20 rounded-t-sm h-[60%]"></div>
+                        <div class="w-full bg-gradient-to-t from-primary/60 to-primary/20 rounded-t-sm h-[45%]"></div>
+                        <div class="w-full bg-gradient-to-t from-primary/60 to-primary/20 rounded-t-sm h-[80%]"></div>
+                        <div class="w-full bg-gradient-to-t from-primary/60 to-primary/20 rounded-t-sm h-[55%]"></div>
+                        <div class="w-full bg-gradient-to-t from-primary/60 to-primary/20 rounded-t-sm h-[90%]"></div>
+                        <div class="w-full bg-gradient-to-t from-secondary/60 to-secondary/20 rounded-t-sm h-[70%]"></div>
+                        <div class="w-full bg-gradient-to-t from-secondary/60 to-secondary/20 rounded-t-sm h-[85%]"></div>
+                      </div>
+                      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-white/5 text-4xl sm:text-6xl font-black pointer-events-none select-none">AI</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Floating Card 1 -->
+              <div class="float-card absolute -top-4 -right-4 sm:top-4 sm:-right-8 glass-strong p-3 sm:p-4 rounded-xl border border-white/10 shadow-xl animate-float">
+                <div class="flex items-center gap-2 sm:gap-3">
+                  <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                    <i data-lucide="trending-up" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+                  </div>
+                  <div>
+                    <div class="text-[10px] sm:text-xs text-white/50">Conversion</div>
+                    <div class="font-bold text-xs sm:text-sm">+128%</div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Floating Card 2 -->
+              <div class="float-card absolute -bottom-4 -left-4 sm:bottom-8 sm:-left-8 glass-strong p-3 sm:p-4 rounded-xl border border-white/10 shadow-xl animate-float-delayed">
+                <div class="flex items-center gap-2 sm:gap-3">
+                  <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-full bg-accent/20 flex items-center justify-center text-accent">
+                    <i data-lucide="zap" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+                  </div>
+                  <div>
+                    <div class="text-[10px] sm:text-xs text-white/50">Automation</div>
+                    <div class="font-bold text-xs sm:text-sm">Active</div>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Floating Card 3 -->
+              <div class="float-card absolute bottom-1/3 -right-6 sm:-right-12 glass-strong p-3 rounded-xl border border-white/10 shadow-xl animate-float-slow hidden sm:block">
+                <div class="flex items-center gap-2">
+                  <div class="w-8 h-8 rounded-full bg-secondary/20 flex items-center justify-center text-secondary">
+                    <i data-lucide="shield-check" class="w-4 h-4"></i>
+                  </div>
+                  <div>
+                    <div class="text-[10px] text-white/50">Security</div>
+                    <div class="font-bold text-xs">Verified</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trusted By -->
+    <section class="py-12 border-y border-white/5 bg-white/[0.02]">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <p class="text-center text-xs sm:text-sm text-light/40 font-medium uppercase tracking-widest mb-8">Trusted by industry leaders</p>
+        <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16">
+          <div class="trusted-logo flex items-center gap-2 font-bold text-lg sm:text-xl tracking-tight">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
+            Google
+          </div>
+          <div class="trusted-logo flex items-center gap-2 font-bold text-lg sm:text-xl tracking-tight">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-10.6L24 0v11.4H10.949M0 12.6h9.75v9.45L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>
+            Microsoft
+          </div>
+          <div class="trusted-logo flex items-center gap-2 font-bold text-lg sm:text-xl tracking-tight">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M15.93 17.09c-.18.18-.52.33-.76.33s-.53-.15-.71-.34l-2.92-2.92-2.92 2.92c-.18.19-.47.34-.71.34s-.58-.15-.76-.33a1.01 1.01 0 0 1 0-1.41l2.93-2.92-2.93-2.92a1.01 1.01 0 0 1 0-1.41c.18-.18.52-.33.76-.33s.53.15.71.34l2.92 2.92 2.92-2.92c.18-.19.47-.34.71-.34s.58.15.76.33a1.01 1.01 0 0 1 0 1.41l-2.93 2.92 2.93 2.92a1.01 1.01 0 0 1 0 1.41z"/></svg>
+            Amazon
+          </div>
+          <div class="trusted-logo flex items-center gap-2 font-bold text-lg sm:text-xl tracking-tight">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="12" r="10"/><path d="M6 12c0-3.5 2.5-6 6-6s6 2.5 6 6-2.5 6-6 6" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+            Netflix
+          </div>
+          <div class="trusted-logo flex items-center gap-2 font-bold text-lg sm:text-xl tracking-tight">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><circle cx="6" cy="6" r="4.5"/><circle cx="18" cy="6" r="4.5"/><circle cx="6" cy="18" r="4.5"/><circle cx="18" cy="18" r="4.5"/><path d="M10.5 6h3M6 10.5v3M18 10.5v3M10.5 18h3" stroke="currentColor" stroke-width="1.5"/></svg>
+            Spotify
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section id="features" class="py-24 lg:py-32 relative">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-section">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Powerful features for <span class="text-gradient">modern teams</span></h2>
+          <p class="text-lg text-light/60">Everything you need to scale your business, automate workflows, and make data-driven decisions — all in one platform.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8 reveal-section">
+          <!-- Feature 1 -->
+          <div class="glass feature-card rounded-2xl p-8 group hover:bg-white/[0.07] hover:border-primary/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="zap" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Fast Performance</h3>
+            <p class="text-light/60 leading-relaxed">Optimised infrastructure ensuring sub-50ms response times and 99.99% reliability for mission-critical workloads.</p>
+          </div>
+          
+          <!-- Feature 2 -->
+          <div class="glass feature-card rounded-2xl p-8 group hover:bg-white/[0.07] hover:border-secondary/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="shield" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Enterprise Security</h3>
+            <p class="text-light/60 leading-relaxed">SOC 2 Type II compliant with end-to-end encryption, SSO, and granular role-based access controls.</p>
+          </div>
+          
+          <!-- Feature 3 -->
+          <div class="glass feature-card rounded-2xl p-8 group hover:bg-white/[0.07] hover:border-accent/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="brain" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">AI Automation</h3>
+            <p class="text-light/60 leading-relaxed">Leverage cutting-edge machine learning models to automate repetitive tasks and predict business outcomes.</p>
+          </div>
+          
+          <!-- Feature 4 -->
+          <div class="glass feature-card rounded-2xl p-8 group hover:bg-white/[0.07] hover:border-primary/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="cloud" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Cloud Integration</h3>
+            <p class="text-light/60 leading-relaxed">Seamlessly connect with AWS, Azure, and GCP. Deploy multi-region clusters with one click.</p>
+          </div>
+          
+          <!-- Feature 5 -->
+          <div class="glass feature-card rounded-2xl p-8 group hover:bg-white/[0.07] hover:border-secondary/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="bar-chart-3" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Analytics Dashboard</h3>
+            <p class="text-light/60 leading-relaxed">Real-time insights with customisable BI visualisations, anomaly detection, and automated reporting.</p>
+          </div>
+          
+          <!-- Feature 6 -->
+          <div class="glass feature-card rounded-2xl p-8 group hover:bg-white/[0.07] hover:border-accent/30 transition-all duration-300 hover:-translate-y-1">
+            <div class="w-14 h-14 rounded-xl bg-accent/10 flex items-center justify-center text-accent mb-6 group-hover:scale-110 transition-transform">
+              <i data-lucide="users" class="w-7 h-7"></i>
+            </div>
+            <h3 class="text-xl font-semibold mb-3">Real-time Collaboration</h3>
+            <p class="text-light/60 leading-relaxed">Work together with live cursors, instant comments, and presence awareness across your entire organisation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section class="py-24 lg:py-32 bg-white/[0.02] border-y border-white/5 relative overflow-hidden">
+      <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[400px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+      
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-section">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">See the product in <span class="text-gradient">action</span></h2>
+          <p class="text-lg text-light/60">A command centre for your entire business. Intuitive, powerful, and beautifully designed.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 lg:gap-6 reveal-section" id="showcase-grid">
+          <!-- Card 1 -->
+          <div class="lg:col-span-2 glass rounded-2xl p-6 lg:p-8 border border-white/10 hover:border-primary/40 transition-colors group">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="text-lg font-semibold group-hover:text-primary transition-colors">Responsive Analytics</h3>
+              <div class="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center text-primary">
+                <i data-lucide="activity" class="w-5 h-5"></i>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div class="flex justify-between text-sm mb-2">
+                <span class="text-light/50">Conversions</span>
+                <span class="text-light font-semibold">+12.5%</span>
+              </div>
+              <div class="h-32 flex items-end gap-2">
+                <div class="flex-1 bg-primary/30 rounded-t-md h-[60%] group-hover:bg-primary/50 transition-colors"></div>
+                <div class="flex-1 bg-primary/30 rounded-t-md h-[40%] group-hover:bg-primary/50 transition-colors"></div>
+                <div class="flex-1 bg-primary/30 rounded-t-md h-[75%] group-hover:bg-primary/50 transition-colors"></div>
+                <div class="flex-1 bg-primary/30 rounded-t-md h-[55%] group-hover:bg-primary/50 transition-colors"></div>
+                <div class="flex-1 bg-primary/30 rounded-t-md h-[90%] group-hover:bg-primary/50 transition-colors"></div>
+                <div class="flex-1 bg-primary/30 rounded-t-md h-[65%] group-hover:bg-primary/50 transition-colors"></div>
+                <div class="flex-1 bg-primary/30 rounded-t-md h-[85%] group-hover:bg-primary/50 transition-colors"></div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Card 2 -->
+          <div class="glass rounded-2xl p-6 border border-white/10 hover:border-secondary/40 transition-colors group">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="text-lg font-semibold group-hover:text-secondary transition-colors">Team Mgmt</h3>
+              <div class="w-10 h-10 rounded-lg bg-secondary/10 flex items-center justify-center text-secondary">
+                <i data-lucide="users" class="w-5 h-5"></i>
+              </div>
+            </div>
+            <div class="flex -space-x-2 mb-4">
+              <img src="http://static.photos/people/200x200/41" alt="Team" class="w-10 h-10 rounded-full border-2 border-dark" loading="lazy">
+              <img src="http://static.photos/people/200x200/42" alt="Team" class="w-10 h-10 rounded-full border-2 border-dark" loading="lazy">
+              <img src="http://static.photos/people/200x200/43" alt="Team" class="w-10 h-10 rounded-full border-2 border-dark" loading="lazy">
+              <div class="w-10 h-10 rounded-full border-2 border-dark bg-secondary/20 flex items-center justify-center text-xs font-bold text-secondary">+5</div>
+            </div>
+            <p class="text-sm text-light/60">8 active members on this workspace</p>
+            <div class="mt-4 flex gap-2">
+              <span class="px-2 py-1 rounded-md bg-white/5 text-xs text-light/70 border border-white/5">Design</span>
+              <span class="px-2 py-1 rounded-md bg-white/5 text-xs text-light/70 border border-white/5">Engineering</span>
+            </div>
+          </div>
+          
+          <!-- Card 3 -->
+          <div class="glass rounded-2xl p-6 border border-white/10 hover:border-accent/40 transition-colors group">
+            <div class="flex items-center justify-between mb-6">
+              <h3 class="text-lg font-semibold group-hover:text-accent transition-colors">Revenue</h3>
+              <div class="w-10 h-10 rounded-lg bg-accent/10 flex items-center justify-center text-accent">
+                <i data-lucide="dollar-sign" class="w-5 h-5"></i>
+              </div>
+            </div>
+            <div class="text-3xl font-bold mb-1">$124,500</div>
+            <div class="text-sm text-accent mb-4 flex items-center gap-1">
+              <i data-lucide="trending-up" class="w-3 h-3"></i>
+              +18.2% this month
+            </div>
+            <div class="h-2 w-full bg-white/5 rounded-full overflow-hidden">
+              <div class="h-full bg-accent w-[78%] rounded-full relative overflow-hidden">
+                <div class="absolute inset-0 bg-white/20 animate-[shimmer_2s_infinite]"></div>
+              </div>
+            </div>
+            <div class="flex justify-between mt-2 text-xs text-light/40">
+              <span>Target</span>
+              <span>78%</span>
+            </div>
+          </div>
+          
+          <!-- Card 4: AI Insights -->
+          <div class="lg:col-span-2 glass rounded-2xl p-6 lg:p-8 border border-white/10 hover:border-primary/40 transition-colors relative overflow-hidden group">
+            <div class="absolute top-0 right-0 w-40 h-40 bg-primary/10 rounded-full blur-[60px] pointer-events-none"></div>
+            <div class="relative z-10">
+              <div class="flex items-center gap-2 mb-4">
+                <div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+                <span class="text-xs font-medium text-primary uppercase tracking-wider">AI Insights</span>
+              </div>
+              <h3 class="text-xl font-bold mb-3">Predictive recommendation</h3>
+              <p class="text-light/70 mb-6 max-w-md">Our AI has detected a 23% churn risk in your enterprise segment. Schedule outreach to the flagged accounts to improve retention.</p>
+              <div class="flex flex-wrap gap-3">
+                <button class="px-4 py-2 rounded-lg bg-primary/20 text-primary text-sm font-medium hover:bg-primary/30 transition-colors">View Details</button>
+                <button class="px-4 py-2 rounded-lg bg-white/5 text-light text-sm font-medium hover:bg-white/10 transition-colors border border-white/10">Dismiss</button>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Card 5 -->
+          <div class="lg:col-span-2 glass rounded-2xl p-6 border border-white/10 hover:border-secondary/40 transition-colors">
+            <div class="flex items-center justify-between mb-4">
+              <h3 class="text-lg font-semibold">Live Activity</h3>
+              <div class="flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></span>
+                <span class="text-xs text-light/50">Real-time</span>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div class="flex items-center justify-between p-3 rounded-lg bg-white/[0.03] border border-white/5">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center text-primary text-xs">JD</div>
+                  <div>
+                    <div class="text-sm font-medium">Deploy to production</div>
+                    <div class="text-xs text-light/40">2 minutes ago</div>
+                  </div>
+                </div>
+                <span class="text-xs text-green-400 bg-green-400/10 px-2 py-1 rounded-md">Success</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-lg bg-white/[0.03] border border-white/5">
+                <div class="flex items-center gap-3">
+                  <div class="w-8 h-8 rounded-full bg-secondary/20 flex items-center justify-center text-secondary text-xs">MK</div>
+                  <div>
+                    <div class="text-sm font-medium">Invoice #4092</div>
+                    <div class="text-xs text-light/40">15 minutes ago</div>
+                  </div>
+                </div>
+                <span class="text-xs text-primary bg-primary/10 px-2 py-1 rounded-md">Processing</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          <!-- Left Visual -->
+          <div class="relative reveal-section">
+            <div class="absolute inset-0 bg-gradient-to-br from-primary/30 to-secondary/30 rounded-3xl blur-[80px] -z-10"></div>
+            <div class="relative glass rounded-3xl p-8 border border-white/10 overflow-hidden min-h-[400px] flex items-center justify-center">
+              <div class="absolute top-8 left-8 w-20 h-20 bg-primary/20 rounded-full blur-xl"></div>
+              <div class="absolute bottom-8 right-8 w-32 h-32 bg-secondary/20 rounded-full blur-xl"></div>
+              <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-48 h-48 bg-accent/10 rounded-full blur-2xl"></div>
+              
+              <div class="relative z-10 text-center">
+                <div class="w-24 h-24 mx-auto mb-6 rounded-2xl bg-gradient-to-br from-primary to-secondary p-[1px]">
+                  <div class="w-full h-full rounded-2xl bg-dark flex items-center justify-center">
+                    <i data-lucide="cpu" class="w-10 h-10 text-light"></i>
+                  </div>
+                </div>
+                <h3 class="text-2xl font-bold mb-2">Next Gen Architecture</h3>
+                <p class="text-light/60 max-w-xs mx-auto">Built for scale from day one with distributed systems and edge computing.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Right Content -->
+          <div class="reveal-section">
+            <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Why leading teams <span class="text-gradient">choose us</span></h2>
+            <p class="text-lg text-light/60 mb-10">We combine cutting-edge technology with intuitive design to deliver an unmatched enterprise experience.</p>
+            
+            <div class="space-y-6">
+              <div class="flex gap-4 group">
+                <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <i data-lucide="rocket" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold mb-1 flex items-center gap-2">
+                    Faster Deployment
+                    <span class="text-xs font-bold text-primary bg-primary/10 px-2 py-0.5 rounded"><span class="inline-counter" data-target="10">0</span>x</span>
+                  </h4>
+                  <p class="text-light/60 text-sm leading-relaxed">Ship in minutes instead of months with our automated CI/CD pipelines and infrastructure-as-code templates.</p>
+                </div>
+              </div>
+              
+              <div class="flex gap-4 group">
+                <div class="w-12 h-12 rounded-xl bg-secondary/10 flex items-center justify-center text-secondary flex-shrink-0 group-hover:bg-secondary/20 transition-colors">
+                  <i data-lucide="layers" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold mb-1 flex items-center gap-2">
+                    Scalable Architecture
+                    <span class="text-xs font-bold text-secondary bg-secondary/10 px-2 py-0.5 rounded"><span class="inline-counter" data-target="99">0</span>%</span>
+                  </h4>
+                  <p class="text-light/60 text-sm leading-relaxed">Handle millions of concurrent users with auto-scaling microservices and global edge distribution.</p>
+                </div>
+              </div>
+              
+              <div class="flex gap-4 group">
+                <div class="w-12 h-12 rounded-xl bg-accent/10 flex items-center justify-center text-accent flex-shrink-0 group-hover:bg-accent/20 transition-colors">
+                  <i data-lucide="lock" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold mb-1 flex items-center gap-2">
+                    Better Security
+                    <span class="text-xs font-bold text-accent bg-accent/10 px-2 py-0.5 rounded"><span class="inline-counter" data-target="256">0</span>-bit</span>
+                  </h4>
+                  <p class="text-light/60 text-sm leading-relaxed">Enterprise-grade encryption, continuous penetration testing, and compliance certifications out of the box.</p>
+                </div>
+              </div>
+              
+              <div class="flex gap-4 group">
+                <div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary flex-shrink-0 group-hover:bg-primary/20 transition-colors">
+                  <i data-lucide="bot" class="w-5 h-5"></i>
+                </div>
+                <div>
+                  <h4 class="text-lg font-semibold mb-1 flex items-center gap-2">
+                    Smart Automation
+                    <span class="text-xs font-bold text-primary bg-primary/10 px-2 py-0.5 rounded"><span class="inline-counter" data-target="75">0</span>%</span>
+                  </h4>
+                  <p class="text-light/60 text-sm leading-relaxed">Reduce manual work with intelligent workflows that learn and optimise based on your team's behaviour.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Statistics -->
+    <section class="py-20 bg-white/[0.02] border-y border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12 reveal-section">
+          <div class="text-center">
+            <div class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gradient mb-2 stat-number" data-target="50" data-prefix="" data-suffix="K+">0K+</div>
+            <p class="text-light/60 font-medium">Active Users</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gradient mb-2 stat-number" data-target="99" data-prefix="" data-suffix="%">0%</div>
+            <p class="text-light/60 font-medium">Uptime</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gradient mb-2 stat-number" data-target="120" data-prefix="" data-suffix="+">0+</div>
+            <p class="text-light/60 font-medium">Countries</p>
+          </div>
+          <div class="text-center">
+            <div class="text-4xl sm:text-5xl lg:text-6xl font-bold text-gradient mb-2 stat-number" data-target="4.9" data-prefix="" data-suffix="/5" data-decimal="true">0/5</div>
+            <p class="text-light/60 font-medium">Average Rating</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-24 lg:py-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-section">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Loved by teams <span class="text-gradient">worldwide</span></h2>
+          <p class="text-lg text-light/60">Don't just take our word for it. Here's what industry leaders have to say about NexCore.</p>
+        </div>
+        
+        <div class="relative reveal-section">
+          <div class="overflow-hidden rounded-2xl" id="testimonial-container">
+            <div class="testimonial-track flex transition-transform duration-500" id="testimonial-track">
+              <!-- Testimonial 1 -->
+              <div class="testimonial-slide w-full flex-shrink-0 px-2">
+                <div class="glass rounded-2xl p-8 lg:p-12 text-center max-w-3xl mx-auto border border-white/10">
+                  <div class="w-16 h-16 mx-auto mb-6 rounded-full p-[2px] bg-gradient-to-br from-primary to-secondary">
+                    <img src="http://static.photos/people/200x200/51" alt="Sarah Chen" class="w-full h-full rounded-full object-cover border-2 border-dark" loading="lazy">
+                  </div>
+                  <div class="flex justify-center gap-1 mb-6">
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                  </div>
+                  <blockquote class="text-xl lg:text-2xl font-medium leading-relaxed mb-6 text-light/90">
+                    "NexCore completely transformed how our engineering team ships product. The AI-driven insights alone have saved us hundreds of hours per quarter."
+                  </blockquote>
+                  <div class="font-semibold">Sarah Chen</div>
+                  <div class="text-sm text-light/50">VP of Engineering, Vercel</div>
+                </div>
+              </div>
+              
+              <!-- Testimonial 2 -->
+              <div class="testimonial-slide w-full flex-shrink-0 px-2">
+                <div class="glass rounded-2xl p-8 lg:p-12 text-center max-w-3xl mx-auto border border-white/10">
+                  <div class="w-16 h-16 mx-auto mb-6 rounded-full p-[2px] bg-gradient-to-br from-secondary to-accent">
+                    <img src="http://static.photos/people/200x200/52" alt="Marcus Johnson" class="w-full h-full rounded-full object-cover border-2 border-dark" loading="lazy">
+                  </div>
+                  <div class="flex justify-center gap-1 mb-6">
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                  </div>
+                  <blockquote class="text-xl lg:text-2xl font-medium leading-relaxed mb-6 text-light/90">
+                    "The security posture and reliability of NexCore is unmatched. We migrated our entire stack and never looked back. Best enterprise decision we've made."
+                  </blockquote>
+                  <div class="font-semibold">Marcus Johnson</div>
+                  <div class="text-sm text-light/50">CTO, Stripe</div>
+                </div>
+              </div>
+              
+              <!-- Testimonial 3 -->
+              <div class="testimonial-slide w-full flex-shrink-0 px-2">
+                <div class="glass rounded-2xl p-8 lg:p-12 text-center max-w-3xl mx-auto border border-white/10">
+                  <div class="w-16 h-16 mx-auto mb-6 rounded-full p-[2px] bg-gradient-to-br from-accent to-primary">
+                    <img src="http://static.photos/people/200x200/53" alt="Elena Rodriguez" class="w-full h-full rounded-full object-cover border-2 border-dark" loading="lazy">
+                  </div>
+                  <div class="flex justify-center gap-1 mb-6">
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                    <i data-lucide="star" class="w-5 h-5 text-yellow-400 fill-yellow-400"></i>
+                  </div>
+                  <blockquote class="text-xl lg:text-2xl font-medium leading-relaxed mb-6 text-light/90">
+                    "Finally, a platform that understands what modern operations need. Scalable, intuitive, and the customer support is absolutely world-class."
+                  </blockquote>
+                  <div class="font-semibold">Elena Rodriguez</div>
+                  <div class="text-sm text-light/50">Head of Ops, Notion</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Dots -->
+          <div class="flex justify-center gap-3 mt-8">
+            <button class="testimonial-dot w-3 h-3 rounded-full bg-primary transition-all" data-index="0" aria-label="Slide 1"></button>
+            <button class="testimonial-dot w-3 h-3 rounded-full bg-white/20 transition-all" data-index="1" aria-label="Slide 2"></button>
+            <button class="testimonial-dot w-3 h-3 rounded-full bg-white/20 transition-all" data-index="2" aria-label="Slide 3"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-24 lg:py-32 bg-white/[0.02] border-y border-white/5">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-16 reveal-section">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Simple, transparent <span class="text-gradient">pricing</span></h2>
+          <p class="text-lg text-light/60">Start free and scale as you grow. No hidden fees, cancel anytime.</p>
+        </div>
+        
+        <div class="grid md:grid-cols-3 gap-8 lg:gap-6 max-w-6xl mx-auto reveal-section items-start">
+          <!-- Starter -->
+          <div class="glass rounded-2xl p-8 border border-white/10 hover:border-white/20 transition-all hover:-translate-y-1">
+            <h3 class="text-lg font-semibold mb-2">Starter</h3>
+            <p class="text-light/50 text-sm mb-6">Perfect for side projects and MVPs.</p>
+            <div class="mb-6">
+              <span class="text-4xl font-bold">Free</span>
+            </div>
+            <a href="#" class="block w-full py-3 rounded-xl bg-white/5 text-center font-semibold text-sm border border-white/10 hover:bg-white/10 transition-colors mb-8">
+              Get Started
+            </a>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                Up to 3 team members
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                5 Projects
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                Basic Analytics
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                Community Support
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/40">
+                <i data-lucide="x" class="w-5 h-5 text-white/20 flex-shrink-0"></i>
+                AI Automation
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Pro -->
+          <div class="pricing-popular glass rounded-2xl p-8 border border-primary/30 relative md:-mt-4 md:mb-[-16px] lg:-mt-6 lg:mb-[-24px] lg:pt-10 lg:pb-10 bg-gradient-to-b from-white/[0.05] to-transparent">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 px-4 py-1 rounded-full bg-gradient-to-r from-primary to-secondary text-xs font-bold text-white shadow-lg shadow-primary/30">
+              Most Popular
+            </div>
+            <h3 class="text-lg font-semibold mb-2">Pro</h3>
+            <p class="text-light/50 text-sm mb-6">For growing teams that need more power.</p>
+            <div class="mb-6">
+              <span class="text-5xl font-bold">$29</span>
+              <span class="text-light/50">/month</span>
+            </div>
+            <a href="#" class="block w-full py-3 rounded-xl btn-primary text-center font-semibold text-sm shadow-lg shadow-primary/30 hover:shadow-primary/50 transition-all mb-8">
+              Start Free Trial
+            </a>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                Up to 20 team members
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                Unlimited Projects
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                Advanced Analytics
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                Priority Support
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                AI Automation
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-primary flex-shrink-0"></i>
+                Custom Integrations
+              </li>
+            </ul>
+          </div>
+          
+          <!-- Enterprise -->
+          <div class="glass rounded-2xl p-8 border border-white/10 hover:border-white/20 transition-all hover:-translate-y-1">
+            <h3 class="text-lg font-semibold mb-2">Enterprise</h3>
+            <p class="text-light/50 text-sm mb-6">Dedicated infrastructure & SLAs.</p>
+            <div class="mb-6">
+              <span class="text-4xl font-bold">Custom</span>
+            </div>
+            <a href="#" class="block w-full py-3 rounded-xl bg-white/5 text-center font-semibold text-sm border border-white/10 hover:bg-white/10 transition-colors mb-8">
+              Contact Sales
+            </a>
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                Unlimited everything
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                Dedicated Account Manager
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                Custom Contracts
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                SSO & SAML
+              </li>
+              <li class="flex items-start gap-3 text-sm text-light/70">
+                <i data-lucide="check" class="w-5 h-5 text-accent flex-shrink-0"></i>
+                99.99% Uptime SLA
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="py-24 lg:py-32">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16 reveal-section">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Frequently asked <span class="text-gradient">questions</span></h2>
+          <p class="text-lg text-light/60">Everything you need to know before getting started.</p>
+        </div>
+        
+        <div class="space-y-4 reveal-section" id="faq-container">
+          <!-- FAQ 1 -->
+          <div class="faq-item glass rounded-xl border border-white/10 overflow-hidden">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="font-semibold pr-4">How does the free trial work?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 flex-shrink-0 faq-icon text-light/50"></i>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <div class="px-6 pb-6 text-light/70 leading-relaxed">
+                  You get full access to all Pro features for 14 days. No credit card required. After the trial, you can choose to upgrade or continue with our free Starter plan with no disruption to your data or projects.
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- FAQ 2 -->
+          <div class="faq-item glass rounded-xl border border-white/10 overflow-hidden">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="font-semibold pr-4">Can I change my plan later?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 flex-shrink-0 faq-icon text-light/50"></i>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <div class="px-6 pb-6 text-light/70 leading-relaxed">
+                  Absolutely. You can upgrade, downgrade, or cancel your plan at any time from your billing dashboard. Prorated charges or credits will be applied automatically.
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- FAQ 3 -->
+          <div class="faq-item glass rounded-xl border border-white/10 overflow-hidden">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="font-semibold pr-4">Is my data secure with NexCore?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 flex-shrink-0 faq-icon text-light/50"></i>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <div class="px-6 pb-6 text-light/70 leading-relaxed">
+                  Security is our top priority. We are SOC 2 Type II certified, GDPR compliant, and use AES-256 encryption at rest and in transit. We also conduct regular third-party penetration tests.
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- FAQ 4 -->
+          <div class="faq-item glass rounded-xl border border-white/10 overflow-hidden">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="font-semibold pr-4">Do you offer refunds?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 flex-shrink-0 faq-icon text-light/50"></i>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <div class="px-6 pb-6 text-light/70 leading-relaxed">
+                  Yes. We offer a 30-day money-back guarantee for all paid plans. If you're not satisfied, contact our support team for a full refund—no questions asked.
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <!-- FAQ 5 -->
+          <div class="faq-item glass rounded-xl border border-white/10 overflow-hidden">
+            <button class="faq-btn w-full flex items-center justify-between p-6 text-left hover:bg-white/[0.02] transition-colors">
+              <span class="font-semibold pr-4">What kind of support do you provide?</span>
+              <i data-lucide="chevron-down" class="w-5 h-5 flex-shrink-0 faq-icon text-light/50"></i>
+            </button>
+            <div class="faq-answer">
+              <div>
+                <div class="px-6 pb-6 text-light/70 leading-relaxed">
+                  Starter plans include community support via Discord and email. Pro plans get priority email and live chat. Enterprise clients receive a dedicated account manager with 24/7 phone support and a custom SLA.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 lg:py-32 px-4">
+      <div class="max-w-5xl mx-auto rounded-3xl bg-animated-gradient p-12 lg:p-20 text-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-dark/40 backdrop-blur-sm"></div>
+        <div class="relative z-10">
+          <h2 class="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6">Ready To Scale Your Business?</h2>
+          <p class="text-lg text-light/80 max-w-2xl mx-auto mb-10">Join thousands of forward-thinking teams who have already made the switch. Start your free trial today.</p>
+          <a href="#pricing" class="inline-flex items-center gap-2 px-8 py-4 rounded-full bg-white text-dark font-bold text-base hover:bg-light/90 transition-all hover:scale-105 shadow-2xl">
+            Start Your Free Trial
+            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+          </a>
+          <p class="mt-4 text-sm text-light/70">No credit card required. 14-day free trial.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact" class="border-t border-white/5 pt-20 pb-10 bg-white/[0.02]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+        <!-- Brand -->
+        <div class="lg:col-span-1">
+          <a href="#home" class="flex items-center gap-2 mb-6">
+            <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-primary to-secondary flex items-center justify-center text-white font-bold">N</div>
+            <span class="text-xl font-bold">NexCore</span>
+          </a>
+          <p class="text-light/60 text-sm mb-6 leading-relaxed">Empowering businesses with AI-driven solutions to scale faster and work smarter.</p>
+          <div class="flex gap-3">
+            <a href="#" class="w-10 h-10 rounded-lg glass flex items-center justify-center text-light/70 hover:text-light hover:bg-white/10 transition-colors" aria-label="Twitter">
+              <i data-lucide="twitter" class="w-4 h-4"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-lg glass flex items-center justify-center text-light/70 hover:text-light hover:bg-white/10 transition-colors" aria-label="LinkedIn">
+              <i data-lucide="linkedin" class="w-4 h-4"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-lg glass flex items-center justify-center text-light/70 hover:text-light hover:bg-white/10 transition-colors" aria-label="GitHub">
+              <i data-lucide="github" class="w-4 h-4"></i>
+            </a>
+            <a href="#" class="w-10 h-10 rounded-lg glass flex items-center justify-center text-light/70 hover:text-light hover:bg-white/10 transition-colors" aria-label="YouTube">
+              <i data-lucide="youtube" class="w-4 h-4"></i>
+            </a>
+          </div>
+        </div>
+        
+        <!-- Quick Links -->
+        <div>
+          <h4 class="font-semibold mb-6">Product</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#features" class="text-light/60 hover:text-light transition-colors">Features</a></li>
+            <li><a href="#pricing" class="text-light/60 hover:text-light transition-colors">Pricing</a></li>
+            <li><a href="#" class="text-light/60 hover:text-light transition-colors">Integrations</a></li>
+            <li><a href="#" class="text-light/60 hover:text-light transition-colors">Changelog</a></li>
+            <li><a href="#" class="text-light/60 hover:text-light transition-colors">Documentation</a></li>
+          </ul>
+        </div>
+        
+        <!-- Company -->
+        <div>
+          <h4 class="font-semibold mb-6">Company</h4>
+          <ul class="space-y-3 text-sm">
+            <li><a href="#" class="text-light/60 hover:text-light transition-colors">About</a></li>
+            <li><a href="#" class="text-light/60 hover:text-light transition-colors">Blog</a></li>
+            <li><a href="#" class="text-light/60 hover:text-light transition-colors">Careers</a></li>
+            <li><a href="#" class="text-light/60 hover:text-light transition-colors">Press</a></li>
+            <li><a href="#" class="text-light/60 hover:text-light transition-colors">Partners</a></li>
+          </ul>
+        </div>
+        
+        <!-- Contact -->
+        <div>
+          <h4 class="font-semibold mb-6">Contact</h4>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3 text-light/60">
+              <i data-lucide="mail" class="w-4 h-4 mt-0.5 flex-shrink-0 text-primary"></i>
+              hello@nexcore.tech
+            </li>
+            <li class="flex items-start gap-3 text-light/60">
+              <i data-lucide="phone" class="w-4 h-4 mt-0.5 flex-shrink-0 text-primary"></i>
+              +1 (555) 000-1234
+            </li>
+            <li class="flex items-start gap-3 text-light/60">
+              <i data-lucide="map-pin" class="w-4 h-4 mt-0.5 flex-shrink-0 text-primary"></i>
+              100 Market Street, Suite 300<br>San Francisco, CA 94105
+            </li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+        <p class="text-sm text-light/40">2024 NexCore Technologies. All rights reserved.</p>
+        <div class="flex gap-6 text-sm text-light/40">
+          <a href="#" class="hover:text-light transition-colors">Privacy Policy</a>
+          <a href="#" class="hover:text-light transition-colors">Terms of Service</a>
+          <a href="#" class="hover:text-light transition-colors">Cookie Policy</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
